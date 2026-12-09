@@ -1,0 +1,15 @@
+# Ultralytics dataset config. Images/labels in YOLO format (see data/README.md)
+path: ../data/fabric_defects
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: hole
+  1: loop          # loose / dropped loop
+  2: needle_line   # vertical line from broken or bent needle
+  3: lycra_fault   # lycra out / drop / cut
+  4: yarn_fault    # double yarn, missing yarn, count mix
+  5: oil_line
+  6: barre         # horizontal stripe (barre / setup mark)
+  7: star_mark
