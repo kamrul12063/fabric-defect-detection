@@ -1,0 +1,4 @@
+ultralytics>=8.2
+opencv-python>=4.8
+# legacy prototype only:
+# super-gradients>=3.7
