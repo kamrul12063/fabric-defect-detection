@@ -1,5 +1,7 @@
 # Fabric Defect Detection on Circular Knitting Machines (YOLO)
 
+[![tests](https://github.com/kamrul12063/fabric-defect-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/kamrul12063/fabric-defect-detection/actions/workflows/tests.yml)
+
 Computer-vision system that detects knitting defects (holes, loops, needle
 lines, lycra faults, …) **while the machine is running**. It raises a
 stop alert before metres of faulty fabric are produced.
@@ -41,12 +43,12 @@ camera on take-down area ──► YOLO detector ──► temporal filter ─�
 
 | Model | Classes | Images | mAP50 | mAP50-95 |
 |---|---|---|---|---|
-| YOLO-NAS prototype (2023) | 1 (loop) | — | *fill in* | *fill in* |
+| YOLO-NAS prototype (2023) | 1 (loop) | — | not measured | not measured |
 | YOLO-NAS fold detector (2023–2024) | 1 (fold) + lamp check | — | not published | not published |
-| YOLOv8s (this repo) | 8 | *fill in* | *fill in* | *fill in* |
+| YOLOv8s (this repo) | 8 | labelling in progress | training in progress | training in progress |
 
-*Numbers are filled in after training on the labelled set. No results are
-claimed until they are measured.*
+*Results will be added after training and evaluation on the labelled set.
+No results are claimed until they are measured.*
 
 ## Run
 
